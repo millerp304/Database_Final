@@ -1,0 +1,50 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.userprefs
+*.pidb
+*.DotSettings.user
+
+## NuGet
+*.nupkg
+*.snupkg
+.nuget/
+
+## User Secrets (stored outside the repo by design, but exclude any local copies)
+secrets.json
+
+## Environment / secrets files
+.env
+.env.*
+appsettings.local.json
+appsettings.*.local.json
+
+## Node / frontend
+node_modules/
+dist/
+.vite/
+*.local
+
+## Logs
+*.log
+npm-debug.log*
+
+## OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+## Salesforce DX
+.sfdx/
+
+## JetBrains / Rider
+.idea/
+
+## Visual Studio Code
+.vscode/
+
+## Build output copied to client wwwroot
+database_final.client/wwwroot/

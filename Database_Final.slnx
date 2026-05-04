@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="database_final.client/database_final.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="Database_Final.Server/Database_Final.Server.csproj" />
+</Solution>

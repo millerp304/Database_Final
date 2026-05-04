@@ -1,0 +1,31 @@
+@Database_Final_Server_HostAddress = https://localhost:7032
+@userId = 1
+@businessId = 1
+@email = dev@example.com
+
+### Login (returns profile)
+POST {{Database_Final_Server_HostAddress}}/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "admin@example.com",
+  "password": "password123"
+}
+
+### Current user
+GET {{Database_Final_Server_HostAddress}}/api/auth/me
+X-User-Id: {{userId}}
+X-Business-Id: {{businessId}}
+X-User-Email: {{email}}
+
+### Schedule events
+GET {{Database_Final_Server_HostAddress}}/api/schedule/events?start=2026-03-22T00:00:00Z&end=2026-03-29T00:00:00Z
+X-User-Id: {{userId}}
+X-Business-Id: {{businessId}}
+X-User-Email: {{email}}
+
+### Time-off requests
+GET {{Database_Final_Server_HostAddress}}/api/timeoff/requests?mine=true
+X-User-Id: {{userId}}
+X-Business-Id: {{businessId}}
+X-User-Email: {{email}}

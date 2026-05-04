@@ -1,0 +1,3 @@
+export const TIME_OFF_TYPES = ['VACATION', 'SICK', 'PERSONAL', 'UNPAID'];
+
+export const SHIFT_STATUSES = ['SCHEDULED', 'COMPLETED', 'CANCELLED'];
